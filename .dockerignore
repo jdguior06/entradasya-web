@@ -1,0 +1,11 @@
+# Lo que NO entra al contexto de "docker build"
+node_modules
+dist
+*.tsbuildinfo
+.env
+.env.*
+*.log
+.git
+.github
+Dockerfile
+.dockerignore
